@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmed Sweets — Artisan Confectionery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">Ahmed Sweets</div>
+      <div class="preloader-bar"><span></span></div>
+      <p class="preloader-text">Crafting sweetness since 1987</p>
+    </div>
+  </div>
+
+  <!-- Cursor glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">✦</span>
+        Ahmed Sweets
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb--1"></div>
+      <div class="hero-orb hero-orb--2"></div>
+      <div class="hero-orb hero-orb--3"></div>
+      <div class="hero-particles" id="heroParticles"></div>
+    </div>
+    <div class="hero-content container">
+      <div class="hero-badge reveal-up">Est. 1987 · Family Recipe</div>
+      <h1 class="hero-title">
+        <span class="hero-line reveal-up" style="--delay: 0.1s">Where Every Bite</span>
+        <span class="hero-line hero-line--accent reveal-up" style="--delay: 0.25s">Tells a Story</span>
+      </h1>
+      <p class="hero-subtitle reveal-up" style="--delay: 0.4s">
+        Handcrafted mithai, baklava, and artisan desserts made with love by the Ahmed family.
+      </p>
+      <div class="hero-actions reveal-up" style="--delay: 0.55s">
+        <a href="#products" class="btn btn-primary">Explore Sweets</a>
+        <a href="#contact" class="btn btn-outline">Order Now</a>
+      </div>
+      <div class="hero-stats reveal-up" style="--delay: 0.7s">
+        <div class="stat">
+          <span class="stat-number" data-target="37">0</span>
+          <span class="stat-label">Years of Craft</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="120">0</span>
+          <span class="stat-label">Sweet Varieties</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="50000">0</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-showcase">
+      <div class="showcase-card showcase-card--1">
+        <div class="showcase-img">🍬</div>
+        <span>Gulab Jamun</span>
+      </div>
+      <div class="showcase-card showcase-card--2">
+        <div class="showcase-img">🥮</div>
+        <span>Baklava</span>
+      </div>
+      <div class="showcase-card showcase-card--3">
+        <div class="showcase-img">🍫</div>
+        <span>Chocolate Barfi</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>✦ Gulab Jamun</span>
+      <span>✦ Kaju Katli</span>
+      <span>✦ Rasgulla</span>
+      <span>✦ Baklava</span>
+      <span>✦ Ladoo</span>
+      <span>✦ Jalebi</span>
+      <span>✦ Barfi</span>
+      <span>✦ Halwa</span>
+      <span>✦ Gulab Jamun</span>
+      <span>✦ Kaju Katli</span>
+      <span>✦ Rasgulla</span>
+      <span>✦ Baklava</span>
+      <span>✦ Ladoo</span>
+      <span>✦ Jalebi</span>
+      <span>✦ Barfi</span>
+      <span>✦ Halwa</span>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal-left">
+          <div class="about-frame">
+            <div class="about-img-main">🏪</div>
+            <div class="about-img-float about-img-float--1">🌹</div>
+            <div class="about-img-float about-img-float--2">✨</div>
+            <div class="about-ring"></div>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <span class="section-tag">Our Story</span>
+          <h2 class="section-title">Three Generations of <em>Sweet Mastery</em></h2>
+          <p>Founded by Haji Ahmed in 1987, our shop began as a small corner stall with a single copper kadai and a dream — to share the authentic taste of traditional sweets with the world.</p>
+          <p>Today, his grandchildren carry forward the same recipes, slow-cooked in pure ghee and adorned with hand-picked saffron threads from Kashmir.</p>
+          <ul class="about-features">
+            <li class="feature-item">
+              <span class="feature-icon">🌿</span>
+              <div>
+                <strong>100% Natural</strong>
+                <p>No artificial colors or preservatives</p>
+              </div>
+            </li>
+            <li class="feature-item">
+              <span class="feature-icon">👨‍🍳</span>
+              <div>
+                <strong>Handcrafted Daily</strong>
+                <p>Fresh batches every morning at 5 AM</p>
+              </div>
+            </li>
+            <li class="feature-item">
+              <span class="feature-icon">🏆</span>
+              <div>
+                <strong>Award Winning</strong>
+                <p>Best Mithai Shop 2024 — City Awards</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="products section" id="products">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Our Collection</span>
+        <h2 class="section-title">Signature <em>Sweets</em></h2>
+        <p class="section-desc">Each piece is a celebration of tradition, texture, and taste.</p>
+      </div>
+      <div class="product-filters reveal-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="traditional">Traditional</button>
+        <button class="filter-btn" data-filter="fusion">Fusion</button>
+        <button class="filter-btn" data-filter="seasonal">Seasonal</button>
+      </div>
+      <div class="products-grid" id="productsGrid">
+        <article class="product-card reveal-up" data-category="traditional">
+          <div class="product-img">🍡</div>
+          <div class="product-info">
+            <span class="product-tag">Bestseller</span>
+            <h3>Gulab Jamun</h3>
+            <p>Soft milk-solid dumplings soaked in rose-cardamom syrup</p>
+            <div class="product-footer">
+              <span class="product-price">$12 / box</span>
+              <button class="product-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card reveal-up" data-category="traditional">
+          <div class="product-img">💎</div>
+          <div class="product-info">
+            <span class="product-tag">Classic</span>
+            <h3>Kaju Katli</h3>
+            <p>Silver-leafed cashew fudge with a melt-in-mouth texture</p>
+            <div class="product-footer">
+              <span class="product-price">$18 / box</span>
+              <button class="product-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card reveal-up" data-category="traditional">
+          <div class="product-img">⚪</div>
+          <div class="product-info">
+            <span class="product-tag">Light</span>
+            <h3>Rasgulla</h3>
+            <p>Spongy cottage cheese balls in light sugar syrup</p>
+            <div class="product-footer">
+              <span class="product-price">$10 / box</span>
+              <button class="product-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card reveal-up" data-category="fusion">
+          <div class="product-img">🥮</div>
+          <div class="product-info">
+            <span class="product-tag">Fusion</span>
+            <h3>Pistachio Baklava</h3>
+            <p>Flaky phyllo layers with honey and crushed pistachios</p>
+            <div class="product-footer">
+              <span class="product-price">$22 / box</span>
+              <button class="product-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card reveal-up" data-category="fusion">
+          <div class="product-img">🍫</div>
+          <div class="product-info">
+            <span class="product-tag">New</span>
+            <h3>Chocolate Barfi</h3>
+            <p>Rich cocoa blended with condensed milk and almonds</p>
+            <div class="product-footer">
+              <span class="product-price">$15 / box</span>
+              <button class="product-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card reveal-up" data-category="seasonal">
+          <div class="product-img">🪷</div>
+          <div class="product-info">
+            <span class="product-tag">Seasonal</span>
+            <h3>Motichoor Ladoo</h3>
+            <p>Tiny gram-flour pearls bound with ghee and saffron</p>
+            <div class="product-footer">
+              <span class="product-price">$14 / box</span>
+              <button class="product-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card reveal-up" data-category="seasonal">
+          <div class="product-img">🌀</div>
+          <div class="product-info">
+            <span class="product-tag">Festive</span>
+            <h3>Jalebi</h3>
+            <p>Crispy spirals dipped in saffron-infused sugar syrup</p>
+            <div class="product-footer">
+              <span class="product-price">$8 / box</span>
+              <button class="product-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card reveal-up" data-category="traditional">
+          <div class="product-img">🧡</div>
+          <div class="product-info">
+            <span class="product-tag">Rich</span>
+            <h3>Gajar Halwa</h3>
+            <p>Slow-cooked carrot pudding with nuts and khoya</p>
+            <div class="product-footer">
+              <span class="product-price">$16 / box</span>
+              <button class="product-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special Offer Banner -->
+  <section class="offer">
+    <div class="offer-bg"></div>
+    <div class="container offer-content reveal-up">
+      <div class="offer-text">
+        <span class="offer-label">Limited Time</span>
+        <h2>Festive Gift Boxes — 20% Off</h2>
+        <p>Curated assortments perfect for Diwali, Eid, and weddings. Free ribbon wrapping included.</p>
+        <a href="#contact" class="btn btn-primary">Claim Offer</a>
+      </div>
+      <div class="offer-visual">
+        <div class="offer-box">🎁</div>
+        <div class="offer-sparkle offer-sparkle--1">✦</div>
+        <div class="offer-sparkle offer-sparkle--2">✦</div>
+        <div class="offer-sparkle offer-sparkle--3">✦</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Visual Feast</span>
+        <h2 class="section-title">Sweet <em>Gallery</em></h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal-up" style="--delay: 0s">
+          <div class="gallery-inner">🍬<span>Gulab Jamun</span></div>
+        </div>
+        <div class="gallery-item reveal-up" style="--delay: 0.1s">
+          <div class="gallery-inner">🥮<span>Baklava</span></div>
+        </div>
+        <div class="gallery-item gallery-item--wide reveal-up" style="--delay: 0.15s">
+          <div class="gallery-inner">🏪<span>Our Shop</span></div>
+        </div>
+        <div class="gallery-item reveal-up" style="--delay: 0.2s">
+          <div class="gallery-inner">🪷<span>Ladoo</span></div>
+        </div>
+        <div class="gallery-item reveal-up" style="--delay: 0.25s">
+          <div class="gallery-inner">🌀<span>Jalebi</span></div>
+        </div>
+        <div class="gallery-item reveal-up" style="--delay: 0.3s">
+          <div class="gallery-inner">💎<span>Kaju Katli</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Our <em>Customers Say</em></h2>
+      </div>
+      <div class="testimonial-slider">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card active">
+            <div class="testimonial-stars">★★★★★</div>
+            <p>"The Gulab Jamun here is unlike anything I've tasted. Soft, fragrant, and perfectly sweet. Ahmed Sweets is our family's go-to for every celebration."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">S</div>
+              <div>
+                <strong>Sarah Khan</strong>
+                <span>Loyal Customer · 8 years</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p>"We ordered 200 gift boxes for our wedding. Every guest complimented the presentation and taste. Truly artisan quality at honest prices."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">R</div>
+              <div>
+                <strong>Raj & Priya</strong>
+                <span>Wedding Clients</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p>"The baklava is world-class. Crispy layers, generous pistachios, and just the right amount of honey. I ship boxes to family overseas every month."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">A</div>
+              <div>
+                <strong>Amir Hassan</strong>
+                <span>International Buyer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-nav">
+          <button class="testimonial-btn" id="prevTestimonial" aria-label="Previous">←</button>
+          <div class="testimonial-dots" id="testimonialDots"></div>
+          <button class="testimonial-btn" id="nextTestimonial" aria-label="Next">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">Visit or <em>Order</em></h2>
+          <p>Walk into our shop for a free tasting, or place a custom order for your next celebration.</p>
+          <ul class="contact-details">
+            <li>
+              <span class="contact-icon">📍</span>
+              <div>
+                <strong>Address</strong>
+                <p>42 Saffron Lane, Old Bazaar District</p>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon">📞</span>
+              <div>
+                <strong>Phone</strong>
+                <p>+1 (555) 234-5678</p>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon">🕐</span>
+              <div>
+                <strong>Hours</strong>
+                <p>Mon–Sat: 8 AM – 10 PM · Sun: 9 AM – 8 PM</p>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon">✉️</span>
+              <div>
+                <strong>Email</strong>
+                <p>hello@ahmedsweets.com</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <form class="contact-form reveal-right" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="order">Order Details</label>
+            <textarea id="order" name="order" rows="4" placeholder="Tell us what sweets you'd like..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span class="btn-text">Send Order Request</span>
+            <span class="btn-loader"></span>
+          </button>
+          <p class="form-success" id="formSuccess">Thank you! We'll get back to you within 24 hours. 🍬</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <span class="logo-icon">✦</span>
+            Ahmed Sweets
+          </a>
+          <p>Handcrafted confections for life's sweetest moments.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="Twitter">X</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#about">About Us</a>
+          <a href="#products">Products</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Popular</h4>
+          <a href="#products">Gulab Jamun</a>
+          <a href="#products">Kaju Katli</a>
+          <a href="#products">Baklava</a>
+          <a href="#products">Gift Boxes</a>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Get seasonal offers and new arrivals.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email" required>
+            <button type="submit">→</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ahmed Sweets. All rights reserved.</p>
+        <p>Made with ♥ and lots of ghee</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">🛒</span>
+    <span class="toast-message" id="toastMessage">Added to cart!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
